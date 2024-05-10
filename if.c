@@ -1,4 +1,6 @@
 #include <stdio.h>
 #include <cs50.h>
 int main(void){
-    int 
+    int x = get_int("x: ");
+    int y = get_int("y: ");
+    ifm(x<y){}
