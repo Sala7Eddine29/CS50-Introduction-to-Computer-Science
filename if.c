@@ -5,6 +5,7 @@ int main(void){
     if(s == 'y'){
         printf("agreed\n");
     }
+     else if(s =='Y')
      else if(s == 'n'){
         printf("NOT AGREE\n");
      }
