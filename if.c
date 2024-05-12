@@ -4,12 +4,11 @@ int main(void){
     int n = get_int("n: ");
 
     // if n is even
-    if()
+    if(    n % 2 ==           )
     {
         printf ("even\n");
     }
         else{
     printf ("odd\n");
         }
-
-    //else
+}
