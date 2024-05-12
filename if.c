@@ -1,6 +1,15 @@
 #include <stdio.h>
 #include <cs50.h>
 int main(void){
-    int x = get_int("x: ");
-    int y = get_int("y: ");
-    ifm(x<y){}
+    int n = get_int("n: ");
+
+    // if n is even
+    if()
+    {
+        printf ("even\n");
+    }
+        else{
+    printf ("odd\n");
+        }
+
+    //else
