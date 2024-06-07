@@ -2,5 +2,5 @@
 #include <stdio.h>
 
 int main(void){
-    printf("hello,world %s\n",);
+    printf("Hello, world");
 }
