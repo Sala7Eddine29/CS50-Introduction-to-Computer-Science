@@ -3,8 +3,17 @@
 
 int main(void)
 {
+    int height;
     do
     {
-        height = get_int("height)
+        height = get_int("height ");
+    }while(height < 1 || height > 8);
+    for (int row = 0;row < height;row++)
+    {
+        for(int column = 0; xx;column++)
+        {
+            printf("#");
+        }
+        printf("\n");
     }
 }
