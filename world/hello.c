@@ -2,5 +2,6 @@
 
 int main (void)
 {
-    printf("
+    string name = get_string("what's your name? ");
+    printf("hello, %s\n", name);
 }
