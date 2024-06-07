@@ -1,5 +1,5 @@
 #include <stdio.h>
-#include <cs5.h>
+#include <cs50.h>
 
 int main (void)
 {
