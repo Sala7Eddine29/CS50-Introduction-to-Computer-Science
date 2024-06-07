@@ -2,5 +2,5 @@
 
 int main (void)
 {
-    printf("hello,berlin\n");
+    printf("
 }
