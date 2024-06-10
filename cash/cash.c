@@ -36,7 +36,7 @@ int main(void)
 }
 
 int get_cents(void)
-(
+{
    // TODO
    int no_cents
    do
@@ -45,22 +45,23 @@ int get_cents(void)
    )
    while(no_cents < 0);
    return no_cents;
-)
+}
 
 int calculate_quarters(int cents)
-(
+{
     // TODO
     int quarters = cents / 25
-    return qurters
-)
+    return quarters
+}
 
    int calculate_dimes(int cents)
-
-
-
 {
-    int dimes = 0;
-    while(cents >= 10){
+   // TODO
+   int dimes = cents / 10;
+   return dimes;
+}
+
+    int calculate_nickels(int cents)
          cents = cents - 10;
          dimes++;
     }
