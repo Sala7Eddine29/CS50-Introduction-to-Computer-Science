@@ -59,7 +59,7 @@ int calculate_dimes(int cents)
 {
     int dimes = 0;
     while(cents >= 10){
-         cents = cents - 25;
+         cents = cents - 10;
          dimes++;
     }
     return dimes;
@@ -67,7 +67,8 @@ int calculate_dimes(int cents)
 
 int calculate_nickels(int cents)
 {
-    // TODO
+    int nickels = 0
+    while(cents >= 5)
     return 0;
 }
 
