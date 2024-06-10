@@ -37,16 +37,20 @@ int main(void)
 
 int get_cents(void)
 {
+   int cents;
    do
    {
     cents = get_int("money owed\n");
-   }while(cents < 0);
-    return 0;
+   }
+   return cents;
 }
 
 int calculate_quarters(int cents)
 {
-    // TODO
+    int quarters = 0;
+    while(cents >=25){
+        cents = cents -25;
+        quarters++;
     return 0;
 }
 
