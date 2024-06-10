@@ -72,7 +72,7 @@ int calculate_nickels(int cents)
         cents = cents - 5;
         nickels++;
     }
-    return nickels;
+    return nickles;
 }
 
 int calculate_pennies(int cents)
