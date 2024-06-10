@@ -44,6 +44,7 @@ int get_cents(void)
        no_cents = get_int("change owed: ");
    )
    while(no_cents < 0);
+   return no_cents
 }
 
 int calculate_quarters(int cents)
