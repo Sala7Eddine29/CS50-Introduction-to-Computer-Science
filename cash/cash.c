@@ -40,7 +40,7 @@ int get_cents(void)
    int cents;
    do
    {
-    cents = get_int("mony owed\n");
+       cents = get_int("mony owed\n");
    }
    return cents;
 }
