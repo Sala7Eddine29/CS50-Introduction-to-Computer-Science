@@ -62,9 +62,9 @@ int calculate_quarters(int cents)
 }
 
     int calculate_nickels(int cents)
-         cents = cents - 10;
+{
          dimes++;
-    }
+
     return dimes;
 }
 
@@ -80,10 +80,4 @@ int calculate_nickels(int cents)
 
 int calculate_pennies(int cents)
 {
-    int pennies = 0;
-    while(cents > 1){
-        cents = cents -1;
-        pennies++;
-    }
-    return pennies;
-}
+    int pen
