@@ -37,7 +37,10 @@ int main(void)
 
 int get_cents(void)
 {
-    // TODO
+   do
+   {
+    cents = get_int("money owed\n");
+   }while(cents < 0);
     return 0;
 }
 
