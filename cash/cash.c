@@ -37,8 +37,8 @@ int main(void)
 
 int get_cents(void)
 {
-   int cents;
    do
+   int cents;
    {
     cents = get_int("money owed\n");
    }
