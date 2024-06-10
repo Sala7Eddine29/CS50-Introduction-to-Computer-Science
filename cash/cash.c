@@ -38,12 +38,13 @@ int main(void)
 int get_cents(void)
 {
    // TODO
-   int no_cents
+   int no_cents;
    do
-   (
+   {
        no_cents = get_int("change owed: ");
-   )
+   }
    while(no_cents < 0);
+    return no_cents;
 }
 
 int calculate_quarters(int cents)
