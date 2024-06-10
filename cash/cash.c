@@ -71,8 +71,9 @@ int calculate_nickels(int cents)
     while(cents >= 5){
         cents = cents - 5;
         nickels++;
+    }
+    return nickels;
 }
-
 int calculate_pennies(int cents)
 {
     // TODO
