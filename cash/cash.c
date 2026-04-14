@@ -11,7 +11,7 @@ int main(void)
     }
     while (card < 0);
 
-    int lenght;
+    int length;
     long tempCard = card;
 
     do
