@@ -66,7 +66,7 @@ int main(void)
         {
             start /= 10;
         }
-        while (start >= 100) // 47/10 = 4.7
+        while (start >= 100); // 47/10 = 4.7
 
         if ((length == 13 || length == 16) && (start / 10 == 4))
         {
