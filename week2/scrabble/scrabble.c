@@ -23,7 +23,7 @@ int main(void)
         }
     }
 
-    for ( int i = 0, n = strlen(player2); i < n; i++)
+    for (int i = 0, n = strlen(player2); i < n; i++)
     {
         if (isalpha(player2[i])) // Question! // Answer
         {
