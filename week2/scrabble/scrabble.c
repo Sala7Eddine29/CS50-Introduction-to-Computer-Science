@@ -33,11 +33,11 @@ int main(void)
     }
 
     // winner/tie
-    if (player1 > player2)
+    if (score1 > score2)
     {
         printf("Player 1 wins!");
     }
-    else if (player2 > player1)
+    else if (score2 > score1)
     {
         printf("Player 2 wins!");
     }
