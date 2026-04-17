@@ -16,9 +16,10 @@ int main(void)
 
     for ( int i = 0, n = strlen(player1); i < n; i++)
     {
-        if (isalpha(player1[i])) // Question!
+        if (isalpha(player1[i])) // Question! // Answer
         {
-            char c
+            char c = toupper(player1[i]);
+            score1 += points[c - 65]
         }
     }
 
