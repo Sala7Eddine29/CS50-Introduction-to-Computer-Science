@@ -16,7 +16,10 @@ int main(void)
 
     for ( int i = 0, n = strlen(player1); i < n; i++)
     {
-        
+        if (isalpha(player1[i])) // Question!
+        {
+            char c
+        }
     }
 
     // winner/tie
