@@ -19,9 +19,30 @@ int main(void)
         if (isalpha(player1[i])) // Question! // Answer
         {
             char c = toupper(player1[i]);
-            score1 += points[c - 65]
+            score1 += points[c - 65];
+        }
+    }
+
+    for ( int i = 0, n = strlen(player2); i < n; i++)
+    {
+        if (isalpha(player2[i])) // Question! // Answer
+        {
+            char c = toupper(player2[i]);
+            score2 += points[c - 65];
         }
     }
 
     // winner/tie
+    if (player1 > player2)
+    {
+        printf("Player 1 wins!");
+    }
+    else if (player2 > player1)
+    {
+        printf("Player 2 wins!");
+    }
+    else
+    {
+        printf("Tie!")
+    }
 }
