@@ -1,4 +1,4 @@
-SELECT birth, name
+SELECT name, birth
 FROM people
 WHERE id IN (
     SELECT person_id
