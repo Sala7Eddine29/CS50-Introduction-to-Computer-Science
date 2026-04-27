@@ -109,41 +109,7 @@ def quote():
     return apology("TODO")
 
 
-@app.route("/register", methods=["GET", "POST"])
-def register():
-    """Register user"""
-    if request.method == "POST":
-        # Get data from form
-        username = request.form.get("username")
-        password = request.form.get("password")
-        confirmation = request.form.get("confirmation")
 
-        # Validate submission
-        if not username:
-            return apology("must provide username", 400)
-        elif not password:
-            return apology("must provide password", 400)
-        elif not confirmation:
-            return apology("must provide confirmation", 400)
-        elif password != confirmation:
-            return apology("passwords do not match", 400)
-
-        # Check if username exists
-        rows = db.execute("SELECT * FROM users WHERE username = ?", username)
-        if len(rows) != 0:
-            return apology("username already taken", 400)
-
-        # Insert user into database
-        hash_value = generate_password_hash(password)
-        try:
-            user_id = db.execute("INSERT INTO users (username, hash) VALUES (?, ?)", username, hash_value)
-            # Log the user in automatically
-            session["user_id"] = user_id
-            return redirect("/")
-        except:
-            return apology("registration error", 400)
-    else:
-        return render_template("register.html")
 
 
 @app.route("/sell", methods=["GET", "POST"])
